@@ -1,0 +1,230 @@
+body{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-bottom: 48px;
+}
+
+.main-nav{
+    display: flex;
+}
+
+.main-nav ul{
+    display: inherit;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    font-size: 14px;
+}
+
+ul li select{
+    border: none;
+}
+
+.logo {
+    width: 100px;
+}
+
+.btn-1{
+    background-color: #fffefe;
+    border-radius: 20px;
+    padding: 5px 22px;
+    border: 0.1px solid #ccc;
+    color: #746f6f;
+    font-size: 14px;
+}
+
+.btn-2 {
+    background-color: #407BFF;
+    border-radius: 20px;
+    padding: 5px 22px;
+    border: none;
+    font-size: 14px;
+}
+
+/* hero section */
+
+.hero{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 20rem;
+    gap: 2rem;
+    margin: 0;
+}
+
+.main-text h1{
+    font-size: 4rem;
+    margin: 0;
+}
+
+.main-text p {
+    font-size: 16px;
+    line-height: 25.6px;
+    font-weight: 400;
+    letter-spacing: normal;
+    color: #939393;
+    margin-bottom: 30px;
+}
+
+.main-text .btn-3 {
+    font-size: 11px;
+    line-height: 16.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #FFFFFF;
+    background-color: #407BFF;
+    border-radius: 30px;
+    padding: 15px 30px;
+    border: none;
+}
+
+.main-text .btn-4 {
+    font-size: 11px;
+    line-height: 16.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #407BFF;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    padding: 15px 30px;
+    border: 1px solid #407BFF;
+}
+
+.main-image img{
+    width: 100%;
+}
+
+
+/* features section */
+.features {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 0 20rem;
+}
+
+.main-faeature .sub-title {
+    font-size: small;
+    color: #407BFF;
+}
+
+.main-faeature h3 {
+    font-size: 38px;
+    line-height: 45.6px;
+    color: #000000;
+    font-weight: 500;
+    margin: 0;
+}
+
+.main-faeature p, li {
+    font-size: 16px;
+    line-height: 25.6px;
+    color: #939393;
+    margin-top: 10px;
+    letter-spacing: normal;
+}
+
+.main-faeature li {
+    list-style: none;
+}
+
+.main-faeature .quote{
+    color: black;
+    font-style: italic;
+}
+
+.main-faeature .person{
+    display: flex;
+    align-items: center;
+}
+
+.main-faeature .person div p{
+    margin: 0;
+    padding: 0 10px;
+    font-size: 15px;
+    color: #000000;
+    
+}
+
+.main-faeature .person  img{
+    width: 60px;
+    border-radius: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media  screen and (max-width: 440px) {
+}
+
+@media  screen and (max-width: 840px) {
+    
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1280px) {
+
+   .hero {
+       padding: 0 8rem;
+   }
+
+   .main-text h1 {
+       font-size: 3rem;
+   }
+}
