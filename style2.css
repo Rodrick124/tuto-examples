@@ -164,6 +164,25 @@ ul li select{
     border-radius: 100%;
 }
 
+.listfeatures {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 0 20rem;
+}
+
+.listed {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.listed img {
+    width: 50%;
+    align-items: start;
+}
+
 
 
 
