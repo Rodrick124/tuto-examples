@@ -77,7 +77,7 @@ ul li select{
     margin-bottom: 30px;
 }
 
-.main-text .btn-3 {
+.btn-3 {
     font-size: 11px;
     line-height: 16.5px;
     font-weight: 700;
@@ -89,7 +89,7 @@ ul li select{
     border: none;
 }
 
-.main-text .btn-4 {
+.btn-4 {
     font-size: 11px;
     line-height: 16.5px;
     font-weight: 700;
@@ -183,17 +183,59 @@ ul li select{
     align-items: start;
 }
 
+/* pricing section */
 
+.pricing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 0;
+    background-color: #d8d8d8;
+}
 
+.pricing .main-title {
+    text-align: center;
+}
 
+.pricing .main-title p{
+    font-size: small;
+    color: #939393;
+}
 
+.main-pricing{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    padding: 2rem;
+}
 
+.pricing-plan {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 250px;
+    padding: 1rem;
+}
 
+.pricing-plan ul{
+    margin: 0 auto;
+    padding: 0 2rem;
+}
 
+.pricing-plan li {
+    list-style: georgian; /*On peut utiliser l'option url() pour inserer une icon*/
+    font-size: 14px;
+    text-align: start;
+    margin-bottom: 10px;
+}
 
-
-
-
+.pricing-plan button{
+    margin: 2rem 0;
+}
 
 
 
